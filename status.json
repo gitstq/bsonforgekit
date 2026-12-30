@@ -1,0 +1,11 @@
+{
+  "name": "BsonForgeKit",
+  "note": "本地完成待发布：去重 web 搜索 GitHub 精确名 bsonforgekit 无同名仓库命中，保留原名；已扫全部 status.json name 及 PromptProof/BrailleForge/LogVeil/SpanCalc/PyDeadwood/FlakePeek/ISBNKit，无 BSON 功能重复（CborForgeKit/MsgpackKit 为其他二进制格式）；42/42 测试全过（含全新复制目录复跑，含 bsonspec 官方向量）；三语 README + MIT；3 条 Angular 提交，无远程、未推送、未用令牌",
+  "progress": 100,
+  "slug": "bsonforgekit",
+  "stage": "待发布",
+  "tests_passed": 42,
+  "tests_total": 42,
+  "topic": "BSON 编解码工具（常用类型编解码、ObjectId 生成解析、Python 对象互转、十六进制转储、CLI）",
+  "updated_at": "2026-12-30T14:27:40+08:00"
+}
